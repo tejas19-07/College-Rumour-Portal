@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Submit a Rumour</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="submit.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div class="icon-box">+</div>
+        <div>
+            <h2>Submit a New Rumour</h2>
+            <p>Share a rumor and provide evidence to help the community verify it</p>
+        </div>
+    </div>
+
+    <div class="info-box">
+        Your submission will be reviewed by the community. Include as much detail as possible.
+    </div>
+
+    <form id="rumourForm" enctype="multipart/form-data">
+
+    <label>Title *</label>
+    <input type="text" placeholder="Brief, descriptive title (min. 10 characters)" minlength="10" required>
+    <small>Minimum 10 characters</small>
+
+    <label>Detailed Description *</label>
+    <textarea placeholder="Provide details about what you heard, when, and from where (min. 20 characters)" minlength="20" required></textarea>
+    <small>Minimum 20 characters</small>
+
+    <label>Category *</label>
+    <select required>
+        <option value="">Select category</option>
+        <option>Academics</option>
+        <option>Faculty</option>
+        <option>Campus Events</option>
+        <option>Exams</option>
+        <option>Other</option>
+    </select>
+
+    <label>Upload Evidence (Image or Video)</label>
+    <input type="file" id="mediaUpload" accept="image/*,video/*">
+
+    <div id="previewContainer"></div>
+
+    <label>Your Name (Optional)</label>
+    <input type="text" placeholder="Anonymous">
+
+    <button type="submit" class="submit-btn">Submit Rumour</button>
+
+</form>
+
+</div>
+
+<script>
+document.getElementById("rumourForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Rumour Submitted Successfully!");
+});
+</script>
+
+</body>
+</html>

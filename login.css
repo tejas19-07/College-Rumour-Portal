@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body.modal-page {
+    /* STEP 1: Replace 'your-homepage-screenshot.jpg' with your actual image file */
+    background: url('your-homepage-screenshot.jpg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.page-overlay {
+    /* STEP 2: This dims the background image to make the card pop */
+    background-color: rgba(0, 0, 0, 0.6); 
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center; /* Vertically Centers */
+    justify-content: center; /* Horizontally Centers */
+}
+
+.container {
+    background: #fff;
+    width: 90%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 25px; /* Rounded on all sides for center look */
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    
+    /* ANIMATION */
+    animation: slideUpFade 0.5s ease-out forwards;
+}
+
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Form Styling - Matching your image exactly */
+h2 { font-size: 24px; margin-bottom: 8px; color: #1a1a1a; }
+p { font-size: 14px; color: #666; margin-bottom: 25px; }
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #5038ed;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.extra-links { margin-top: 20px; }
+.extra-links p { margin-bottom: 5px; }
+.extra-links a { color: #5038ed; text-decoration: none; font-weight: 500; }
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-icons div {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #eee;
+}
+
+.social-icons img { width: 20px; }

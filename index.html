@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Rumour Verification Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkgLleu6NHVQIe-dRz3-v-LoMx3zpV3_VzPw&s" alt="Atharva College Logo">
+                <span>Atharva College of Engineering</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+
+                <li class="dropdown">
+                    <a href="#">About</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#about">About Portal</a></li>
+                        <li><a href="HIW.html">How It Works</a></li>
+                        <li><a href="WIE.html">Why It Exists</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Rumours</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="viewrumor.html">View Rumours</a></li>
+                        <li><a href="statistic.html">Statistics</a></li>
+                        <li><a href="checkrumor.html">Check Rumour</a></li>
+                        <li><a href="latestrumor.html">Latest Rumours</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#" class="btn-nav" onclick="openRoleModal()">Sign In</a></li>
+                <li><a href="register.html" class="btn-nav" onclick="openRegisterModal()">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+        <div class="hero-content"> 
+            <h1>Stop Rumours. Start Facts.</h1>
+            <p>A secure platform to verify and manage college-related rumours with transparency.</p>
+
+            <div class="hero-buttons">
+                <a href="submit.html" class="btn primary">
+                    <i class="fas fa-plus-circle"></i> Submit a Rumour
+                </a>
+                <a href="view.html" class="btn secondary">
+                    <i class="fas fa-check-circle"></i> View Verified Rumours
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="how-it-works">
+        <h2>How It Works</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <i class="fas fa-edit icon"></i>
+                <h3>Submit Rumour</h3>
+                <p>Students report unverified campus information securely and anonymously.</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-lock icon"></i>
+                <h3>Admin Verification</h3>
+                <p>Authorized administrators review and verify the submitted rumour.</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-check-circle icon"></i>
+                <h3>Publish Result</h3>
+                <p>Verified results are published to eliminate misinformation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= STATISTICS PREVIEW ================= -->
+    <section class="statistics-preview">
+        <h2>Platform Statistics</h2>
+
+        <div class="stats-container">
+            <div class="stat-box">
+                <h3>120+</h3>
+                <p>Total Rumours</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>85</h3>
+                <p>Verified</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>30</h3>
+                <p>False</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>5</h3>
+                <p>Under Review</p>
+            </div>
+        </div>
+
+        <a href="statistic.html" class="btn primary">View Detailed Statistics</a>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="about" id="about">
+        <h2>About the Portal</h2>
+
+        <p>
+            The College Rumour Verification Portal is developed to combat misinformation 
+            within the campus. It provides a structured system where rumours can be submitted, 
+            verified, and clarified transparently, promoting trust and accountability.
+        </p>
+
+        <div class="about-images">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1170&auto=format&fit=crop" alt="Students Discussion">
+            <img src="https://images.unsplash.com/photo-1699347914988-c61ec13c99c5?q=80&w=1170&auto=format&fit=crop" alt="College Campus">
+            <img src="https://plus.unsplash.com/premium_photo-1661877737564-3dfd7282efcb?q=80&w=1200&auto=format&fit=crop" alt="Team Collaboration">
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 College Rumour Verification Portal</p>
+            <p>Developed by Students of Atharva College of Engineering</p>
+            <p>All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- ================= ROLE SELECTION MODAL ================= -->
+<div class="role-overlay" id="roleOverlay" onclick="closeRoleModal()"></div>
+
+<div class="role-modal" id="roleModal">
+    <h3>Select Login Type</h3>
+
+    <a href="login.html?role=student" class="role-btn student">
+        <i class="fas fa-user-graduate"></i>
+        Login as Student
+    </a>
+
+    <a href="login.html?role=admin" class="role-btn admin">
+        <i class="fas fa-user-shield"></i>
+        Login as Administrator
+    </a>
+</div>
+
+<script>
+function openRoleModal() {
+    document.getElementById("roleOverlay").classList.add("active");
+    document.getElementById("roleModal").classList.add("active");
+}
+
+function closeRoleModal() {
+    document.getElementById("roleOverlay").classList.remove("active");
+    document.getElementById("roleModal").classList.remove("active");
+}
+</script>
+
+</body>
+</html>

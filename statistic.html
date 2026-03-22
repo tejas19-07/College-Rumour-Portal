@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rumour Analytics</title>
+
+<link rel="stylesheet" href="statistic.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>📊 Rumour Analytics Dashboard</h1>
+        <p>Live insights of campus rumour activity</p>
+        <span>Last Updated: 3 March 2026</span>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="cards">
+        <div class="card">
+            <h4>Total Rumours</h4>
+            <h2>124</h2>
+        </div>
+        <div class="card verified">
+            <h4>Verified</h4>
+            <h2>78</h2>
+        </div>
+        <div class="card false">
+            <h4>False</h4>
+            <h2>32</h2>
+        </div>
+        <div class="card pending">
+            <h4>Pending</h4>
+            <h2>14</h2>
+        </div>
+    </div>
+
+    <!-- Charts Section -->
+    <div class="charts">
+
+        <div class="chart-box">
+            <h3>Category Distribution</h3>
+            <canvas id="pieChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h3>Monthly Rumour Trend</h3>
+            <canvas id="lineChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h3>Verification Status</h3>
+            <canvas id="barChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h3>Engagement Overview</h3>
+            <canvas id="doughnutChart"></canvas>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+Chart.defaults.animation.duration = 1500;
+
+// PIE
+new Chart(document.getElementById("pieChart"), {
+    type: "pie",
+    data: {
+        labels: ["Academics", "Exams", "Events", "Transport", "Admin"],
+        datasets: [{
+            data: [40, 30, 15, 10, 5],
+            backgroundColor: [
+                "#6C63FF",
+                "#00C9A7",
+                "#F9C74F",
+                "#F94144",
+                "#90BE6D"
+            ]
+        }]
+    }
+});
+
+// LINE (Black Line)
+new Chart(document.getElementById("lineChart"), {
+    type: "line",
+    data: {
+        labels: ["Jan", "Feb", "Mar", "Apr", "May"],
+        datasets: [{
+            label: "Rumours",
+            data: [20, 35, 45, 30, 50],
+            borderColor: "#000000",
+            backgroundColor: "rgba(0,0,0,0.05)",
+            fill: true,
+            tension: 0.4
+        }]
+    }
+});
+
+// BAR
+new Chart(document.getElementById("barChart"), {
+    type: "bar",
+    data: {
+        labels: ["Verified", "False", "Pending"],
+        datasets: [{
+            label: "Count",
+            data: [78, 32, 14],
+            backgroundColor: ["#00C853", "#D50000", "#FFC107"]
+        }]
+    }
+});
+
+// DOUGHNUT
+new Chart(document.getElementById("doughnutChart"), {
+    type: "doughnut",
+    data: {
+        labels: ["High Activity", "Medium Activity", "Low Activity"],
+        datasets: [{
+            data: [50, 30, 20],
+            backgroundColor: ["#6C63FF", "#00C9A7", "#F9C74F"]
+        }]
+    }
+});
+</script>
+
+</body>
+</html>

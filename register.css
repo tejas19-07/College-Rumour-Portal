@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body.modal-page {
+    /* Use the same screenshot of your home page here */
+    background: url('your-homepage-screenshot.jpg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.page-overlay {
+    background-color: rgba(0, 0, 0, 0.6); /* Dims the background */
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center; /* Centers vertically */
+    justify-content: center; /* Centers horizontally */
+}
+
+.container {
+    background: #fff;
+    width: 90%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    
+    /* SLIDE UP ANIMATION */
+    animation: slideUpFade 0.5s ease-out forwards;
+}
+
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h2 { font-size: 26px; font-weight: 600; margin-bottom: 5px; }
+p { color: #666; font-size: 14px; margin-bottom: 25px; }
+
+/* Input Group for First/Last Name */
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    text-align: left;
+    color: #444;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #5038ed;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #402bc0;
+}
+
+.bottom-text {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+.bottom-text a {
+    color: #5038ed;
+    text-decoration: none;
+    font-weight: 600;
+}

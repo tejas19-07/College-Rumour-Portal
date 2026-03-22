@@ -1,0 +1,178 @@
+/* ================= GLOBAL ================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(rgba(27,60,115,0.9), rgba(27,60,115,0.9)),
+                url("https://images.unsplash.com/photo-1552831636-04ac29e01c89?q=80&w=1170&auto=format&fit=crop");
+    background-size: cover;
+    background-position: center;
+    padding: 60px 20px;
+    min-height: 100vh;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    max-width: 750px;
+    margin: auto;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ================= HEADER ================= */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #1b3c73, #2456a6);
+    color: white;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1b3c73;
+}
+
+.header p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* ================= INFO BOX ================= */
+.info-box {
+    background: linear-gradient(135deg, #e8f1ff, #f5f9ff);
+    color: #1b3c73;
+    padding: 18px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    font-size: 14px;
+    border-left: 5px solid #2456a6;
+}
+
+/* ================= FORM ================= */
+label {
+    display: block;
+    margin-top: 22px;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Inputs */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 14px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: 0.3s ease;
+    background: #f9fbff;
+}
+
+/* Focus effect */
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #2456a6;
+    box-shadow: 0 0 10px rgba(36,86,166,0.2);
+    outline: none;
+    background: #ffffff;
+}
+
+textarea {
+    resize: none;
+    height: 130px;
+}
+
+small {
+    font-size: 12px;
+    color: #777;
+}
+
+/* File Input */
+input[type="file"] {
+    background: #eef3ff;
+    padding: 12px;
+    cursor: pointer;
+}
+
+/* ================= BUTTON ================= */
+.submit-btn {
+    margin-top: 35px;
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #ff8c32, #ffb347);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* ================= PREVIEW ================= */
+#previewContainer {
+    margin-top: 20px;
+}
+
+#previewContainer img,
+#previewContainer video {
+    max-width: 100%;
+    border-radius: 15px;
+    margin-top: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .container {
+        padding: 25px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
